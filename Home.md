@@ -1,1 +1,1 @@
-#Welcome to the jscore wiki!
+# Welcome to the jscore wiki!
